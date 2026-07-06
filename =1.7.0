@@ -1,0 +1,7 @@
+Collecting faiss-cpu
+  Using cached faiss_cpu-1.14.3-cp313-cp313-win_amd64.whl.metadata (7.8 kB)
+Requirement already satisfied: numpy>=1.25 in c:\users\aishwar\rag-research-papers\venv\lib\site-packages (from faiss-cpu) (2.5.0)
+Requirement already satisfied: packaging in c:\users\aishwar\rag-research-papers\venv\lib\site-packages (from faiss-cpu) (26.2)
+Using cached faiss_cpu-1.14.3-cp313-cp313-win_amd64.whl (16.2 MB)
+Installing collected packages: faiss-cpu
+Successfully installed faiss-cpu-1.14.3

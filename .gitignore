@@ -1,0 +1,93 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / editor folders
+.vscode/
+.idea/
+*.swp
+*~
+*.sublime-workspace
+*.sublime-project
+
+# OS / system files
+.DS_Store
+Thumbs.db
+
+# ---- Project-specific ignores ----
+# Large data / model storage (download via scripts)
+embeddings/
+models/
+papers/
+vector_store/
+
+# Logs and runtime outputs (safe to discard)
+*.log
+*.txt
+
+# Keep essential text files
+!README.md
+!requirements.txt
+
+# Backup copies of source files
+*.backup
+*.backup2
+
+# Temporary test output in src (optional)
+src/*.log
+src/*.txt
+src/output*
+src/debug*
+src/long*
+src/test_*.log
